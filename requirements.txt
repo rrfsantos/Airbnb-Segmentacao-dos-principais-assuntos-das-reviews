@@ -1,0 +1,12 @@
+# Versões usadas na reexecução de dezembro de 2026 (Python 3.13)
+pandas==3.0.5
+numpy==2.5.3
+scikit-learn==1.9.1
+pyLDAvis==3.4.0
+wordcloud==1.9.6
+matplotlib==3.11.2
+nltk==3.10.4
+
+# Só para a etapa de tradução do notebook 1 (não reexecutada; versão usada em 2022).
+# Instale à parte, pois fixa versões antigas de httpx e idna:
+# googletrans==3.1.0a0
